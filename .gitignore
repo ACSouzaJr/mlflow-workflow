@@ -10,5 +10,6 @@ wheels/
 .venv
 
 # MLflow files
-mlruns
+mlruns/
 mlflow.db
+mlartifacts/
